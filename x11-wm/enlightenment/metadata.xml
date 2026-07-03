@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
 <pkgmetadata>
-  <maintainer type="person">
-    <email>juippis@gentoo.org</email>
-    <name>Joonas Niilola</name>
+  <maintainer type="project">
+    <email>gentoo@digadd.de</email>
+    <name>DA Labs Overlay</name>
   </maintainer>
   <use>
     <flag name="xwayland">Enable XWayland application support</flag>
