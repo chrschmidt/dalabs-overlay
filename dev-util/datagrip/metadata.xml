@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+  <maintainer type="project">
+    <email>gentoo@digadd.de</email>
+    <name>DA Labs Overlay</name>
+  </maintainer>
+  <longdescription>
+    JetBrains DataGrip is a powerful cross-platform IDE for relational
+    and NoSQL databases.
+  </longdescription>
+</pkgmetadata>
