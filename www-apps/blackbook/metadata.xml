@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+  <maintainer type="project">
+    <email>gentoo@digadd.de</email>
+    <name>DA Labs Overlay</name>
+  </maintainer>
+  <longdescription>
+    Flask web front end for an LDAP address book. This package installs the
+    fork used as the editor for a Mitel SIP-DECT phone book (E.164 phone number
+    normalisation, CSRF protection, DN authorization, OpenRC service).
+  </longdescription>
+  <upstream>
+    <remote-id type="github">chrschmidt/blackbook</remote-id>
+  </upstream>
+  <use>
+    <flag name="cron">Pull in <pkg>virtual/cron</pkg> and a service user that may use cron, for scheduled maintenance commands</flag>
+  </use>
+</pkgmetadata>
